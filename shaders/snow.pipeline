@@ -1,0 +1,12 @@
+# Snow only in the focused window, to save GPU and battery
+startgroup
+    animation_start os-window-focus-in
+    animation_stop os-window-focus-out
+    # milliseconds between frames: 33 is about 30 fps
+    animation_step 33
+    var float SNOW_OPACITY = 0.18
+    var float SNOW_DENSITY = 0.45
+    var float SNOW_SPEED = 1.0
+    var float SNOW_SIZE = 1.0
+    shaders snow
+endgroup
